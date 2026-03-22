@@ -12,6 +12,8 @@
   "type": "module",
   "dependencies": {
     "@zed-industries/claude-agent-acp": "^0.22.2",
+    "dotenv": "^17.3.1",
+    "openai": "^6.32.0",
     "weixin-acp": "^0.1.1",
     "weixin-agent-sdk": "^0.1.0"
   }
